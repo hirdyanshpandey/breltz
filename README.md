@@ -1,2 +1,9 @@
-# Breltz Profit Intelligence
-Open index.html directly or deploy this folder as a static GitHub Pages site. No build or API key needed. This is a standalone reconstruction of the inspected dashboard, with the interactive upgrade integrated. Original repository PDFs and workflow are not included. Synthetic data, browser-only state, rule-based copilot; production integrations are proposed. Initial contribution: INR -14,400. Replay refund: INR -15,760. Duplicate/invalid events must not change totals. Use the guided demo and consistency checks in Overview. Browser testing not performed.
+# Breltz Bags × Hawky.ai — Return & Profit Intelligence Prototype
+
+Interactive Product Manager / Forward Deployed Engineer assignment prototype and executive one-pager for **Breltz Bags**.
+
+## Files
+- **`index.html`** — Interactive 6-view FDE prototype (Executive Overview + Margin Recovery Simulator, **Auto-Pilot Command** zero-manual ingestion/evaluation/department-sync simulator, Creative Profit Lab + Pre-Launch Spec Gate, Unified Order Ledger + Meta CAPI Event Simulator, Pre-Return Interception Mobile Widget, and 30/60/90 Rollout Plan).
+- **`one-pager.html`** — Print-to-PDF ready executive one-pager (also accessible via the header link in `index.html`).
+- **`ONE_PAGER.md`** — Markdown version of the one-pager.
+- **`assets/data.js`**, **`assets/app.js`**, **`assets/styles.css`** — Static client-side assets (no build step or API keys required; deploys directly to GitHub Pages).

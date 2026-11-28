@@ -1,1 +1,235 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Breltz | Profit Intelligence</title><style> *{box-sizing:border-box}body{margin:0;background:#f2f5fa;color:#17243b;font:15px/1.6 system-ui}header,nav,main,footer{padding:20px max(20px,calc((100vw - 1150px)/2))}header{background:#14233b;color:white}nav{display:flex;gap:16px;flex-wrap:wrap;background:white;position:sticky;top:0;z-index:2}nav a{color:#087f75}section{display:none}section.active{display:block}h1{font-size:clamp(32px,5vw,56px);line-height:1.1}.grid,.journey{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}.tile,.subpanel,.journey>div{background:white;border:1px solid #dbe3ed;border-radius:16px;padding:20px;margin:8px 0}.tile b{display:block;font-size:24px}.heroalert{background:linear-gradient(120deg,#17243b,#17665f);color:white;padding:24px;border-radius:20px;margin:16px 0}.heroalert strong{display:block;font-size:48px}.barrow{display:grid;grid-template-columns:120px 1fr 100px;gap:10px;margin:12px 0}.track{background:#e0e7ef;border-radius:12px;overflow:hidden}.fill{background:#159e90;height:100%;transition:width .5s}button,select,input{font:inherit;padding:10px;border:1px solid #cbd5e1;border-radius:9px;background:white;color:#17243b}button{cursor:pointer}.primary{background:#087f75;color:white}.scroll{overflow:auto;max-height:480px}table{width:100%;border-collapse:collapse;background:white}td,th{padding:12px;text-align:left;border-bottom:1px solid #e0e5ed;white-space:nowrap}pre,#detail,#answer{white-space:pre-wrap;background:white;padding:16px;border-radius:12px}.donut{width:120px;height:120px;border-radius:50%;display:grid;place-items:center}.donut div{background:white;border-radius:50%;padding:20px}footer{color:#58677e}@media(max-width:600px){nav{position:static}.barrow{grid-template-columns:85px 1fr 85px}.heroalert strong{font-size:36px}}</style><link rel="stylesheet" href="assets/experience.css"></head><body><header><strong>BRELTZ / PROFIT INTELLIGENCE</strong> · Interactive assignment</header><nav><a href="#overview">Overview</a><a href="#ledger">Ledger</a><a href="#passport">Orders</a><a href="#pipeline">Pipeline</a><a href="#departments">Departments</a><a href="#copilot">AI Copilot</a></nav><main><section id="overview"><h1>Revenue is not profit.</h1><p>Riya · Commuter 28L · 200 synthetic orders · Excludes tax</p><div class="heroalert">NET CONTRIBUTION<strong id="heroProfit"></strong><span id="heroMargin"></span></div><div class="grid" id="metrics"></div><div class="subpanel"><h3>Where the money went</h3><div id="chart"></div></div><div class="subpanel"><h3>Order outcomes</h3><div class="donut" id="donut"><div>200</div></div><div id="legend"></div></div><div class="journey"><div>01 Creator + ads</div><div>02 Tracking evidence</div><div>03 Order ledger</div><div>04 Delivery / return</div><div>05 Contribution</div><div>06 Department actions</div></div><button onclick="location.hash='pipeline'">Run refund simulation →</button></section><section id="ledger"><h2>Financial reconciliation</h2><div class="scroll"><table id="finance"></table></div><p id="coverage"></p></section><section id="passport"><h2>Order financial passport</h2><input id="search" placeholder="Find order" oninput="renderOrders()"><select id="filter" onchange="renderOrders()"><option>All</option><option>Retained</option><option>Returned</option><option>RTO</option></select><p id="detail">Select an order.</p><div class="scroll"><table id="orders"></table></div></section><section id="pipeline"><h2>Event ingestion</h2><p>Simulate a refund, duplicate and invalid event.</p><button onclick="ingest('return')">Replay refund + QC</button> <button onclick="ingest('duplicate')">Replay duplicate</button> <button onclick="ingest('invalid')">Replay invalid</button> <button onclick="reset()">Reset</button><pre id="log"></pre></section><section id="departments"><h2>Department reports</h2><div id="reports" class="grid"></div><button onclick="downloadReport()">Export JSON</button></section><section id="copilot"><h2>AI Copilot</h2><p>Rule-based prototype; no live LLM.</p><select id="question"><option value="profit">Why is the campaign losing money?</option><option value="cause">Likely return cause?</option><option value="action">Recommended actions?</option></select><button onclick="answer()">Generate answer</button><p id="answer"></p></section></main><footer>Synthetic demonstration. Production integrations are proposed.</footer><script src="assets/app.js"></script><script src="assets/experience.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Breltz × Hawky.ai — Smart Adaptive Auto-Report &amp; Ops Intelligence</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-group">
+      <div class="brand-mark">BH</div>
+      <div>
+        <div class="brand-title">Breltz × Hawky.ai — Smart Adaptive Profit Intelligence</div>
+        <div class="brand-sub">Drop any messy client files → Auto-Identify Sources &amp; Columns → Dynamic Multi-Channel Report &amp; Auto-Fixes</div>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <span class="pill-badge" id="data-status-pill"><span class="dot"></span> Waiting for Client Files</span>
+      <button class="btn btn-sm btn-danger" id="btn-reset-all" style="display:none;">Reset / Clear All</button>
+      <a class="btn-link" href="one-pager.html">One-Pager →</a>
+    </div>
+  </header>
+
+  <nav class="nav-bar" aria-label="Primary Views">
+    <div class="nav-tabs">
+      <button class="nav-tab active" data-view="upload">1. Smart Ingest &amp; Dynamic Report <span class="persona-tag">Any File · Auto-Detect</span></button>
+      <button class="nav-tab" data-view="departments">2. Department Action Board <span class="persona-tag">All 5 Teams</span></button>
+      <button class="nav-tab" data-view="tools">3. Stitched Data &amp; Auto-Fix Tools <span class="persona-tag">Ledger + Guardrails</span></button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- TAB 1: SMART INGEST & DYNAMIC REPORT -->
+    <section id="view-upload" class="view active">
+      <div class="card upload-card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title" style="font-size:18px;">Drop Any Messy Client Files — Smart System Identifies &amp; Builds the Report Automatically</h2>
+            <p class="card-sub">Works with any format or column names: Shopify, Amazon Seller Central, Myntra Monthly, Corporate/Pop-ups, Meta/Google/Creator Ads, Unicommerce/Shiprocket, Warehouse QC, Freshdesk/Phone notes, or any arbitrary file.</p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn btn-sm btn-primary" id="btn-load-demo">Load Full Breltz Bundle (6 Messy Silos)</button>
+            <button class="btn btn-sm" id="btn-download-sample">Download Sample CSV</button>
+          </div>
+        </div>
+
+        <div id="client-dropzone" class="dropzone" tabindex="0" role="button" aria-label="Upload client data files">
+          <input type="file" id="client-file-input" multiple accept=".csv,.tsv,.json,.txt,.xlsx,.xls" hidden>
+          <div class="dropzone-icon">📂</div>
+          <div class="dropzone-title">Drag &amp; drop any client files here, or <span class="dropzone-link">browse files</span></div>
+          <div class="dropzone-sub"><strong>CSV, Excel (.xlsx/.xls), JSON, TSV, TXT</strong> · Auto-detects platform, semantic column roles, join keys (<code>order_id</code> + <code>phone/email</code> fallback), and builds only the report modules your data supports</div>
+        </div>
+      </div>
+
+      <!-- EMPTY STATE -->
+      <div id="empty-state-upload" class="card" style="text-align:center;padding:34px 24px;">
+        <div style="font-size:28px;margin-bottom:8px;">🧠</div>
+        <h3 style="margin:0 0 6px;font-size:17px;">Clean Workspace — Drop Any Client File to Start</h3>
+        <p class="text-muted" style="max-width:660px;margin:0 auto 18px;font-size:13.5px;">
+          No fixed template needed. Drop 1 or multiple raw files above (or click <strong>Load Full Breltz Bundle</strong> to test all 6 real silos from the discovery call) and the system adapts automatically:
+        </p>
+        <div class="grid-3" style="text-align:left;margin-bottom:0;">
+          <div class="connector-item">
+            <div class="connector-top"><span>1. Auto-Identify Any Format</span><span class="badge badge-info">Smart Schema</span></div>
+            <div class="connector-sub">Maps weird column names automatically (e.g. <code>Amount Spent</code>, <code>Landing Site</code>, <code>Discount Code</code>, <code>Grade</code>, <code>Phone</code>) across all channels.</div>
+          </div>
+          <div class="connector-item">
+            <div class="connector-top"><span>2. Stitch &amp; Evaluate Truth</span><span class="badge badge-warn">Multi-Silo Join</span></div>
+            <div class="connector-sub">Joins on <code>order_id</code> + <code>phone</code> fallback, separates COD RTO vs CIR vs Quality, flags 2-colour bracketing &amp; Repeat vs First-Time buyers.</div>
+          </div>
+          <div class="connector-item">
+            <div class="connector-top"><span>3. Adaptive Report &amp; Fixes</span><span class="badge badge-success">Zero Manual</span></div>
+            <div class="connector-sub">Dynamically builds the exact report sections your files unlock + Spend → Problem → Fix board for all 5 departments.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DYNAMIC REPORT OUTPUT (100% driven by uploaded files) -->
+      <div id="live-report-wrap" style="display:none;">
+        <div class="report-banner" style="margin-bottom:18px;">
+          <div>
+            <div style="color:#5eead4;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;">Adaptive Auto-Generated Intelligence Report</div>
+            <h3 id="report-headline" style="margin:4px 0 4px;font-size:19px;color:#fff;"></h3>
+            <div id="report-subline" style="font-size:12.5px;color:#cbd5e1;"></div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn btn-sm btn-primary" id="btn-export-html">Download Full Report (HTML)</button>
+            <button class="btn btn-sm" id="btn-export-json" style="background:rgba(255,255,255,0.12);color:#fff;border-color:rgba(255,255,255,0.25);">Export JSON</button>
+          </div>
+        </div>
+
+        <div class="kpi-grid" id="report-kpis"></div>
+
+        <!-- Auto-Detected Sources & Semantic Column Mapping -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Auto-Identified Files, Channels &amp; Column Mapping</h3>
+              <p class="card-sub">Every file's source system, detected column roles, join strategy, and data completeness</p>
+            </div>
+            <span class="badge badge-info" id="attribution-badge">Attribution Confidence</span>
+          </div>
+          <div class="table-wrap">
+            <table id="report-files-table"></table>
+          </div>
+        </div>
+
+        <!-- Dynamically Rendered Analysis Modules (adapts to whatever files were uploaded!) -->
+        <div id="adaptive-modules-grid" class="grid-2"></div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Smart Pipeline Execution Trace</h3>
+              <p class="card-sub">Live log of schema detection, multi-silo stitching, attribution tiers &amp; anomaly findings</p>
+            </div>
+          </div>
+          <div class="log-box" id="pipeline-log"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: DEPARTMENT ACTION BOARD -->
+    <section id="view-departments" class="view">
+      <div class="view-header">
+        <div>
+          <h1>Connected Department Action Board ("Where Product Moves, Money Moves")</h1>
+          <p>Built live from your uploaded files so every team sees the same verified Spend, Actual Problem, and Exact Fix — zero gut feelings.</p>
+        </div>
+        <span class="badge badge-info">All 5 Teams Synced</span>
+      </div>
+
+      <div id="empty-state-depts" class="card" style="text-align:center;padding:36px 24px;">
+        <h3 style="margin:0 0 6px;">Upload Client Files First</h3>
+        <p class="text-muted" style="margin:0 0 14px;">Drop any client files in Tab 1 (or load the 6-file Breltz bundle) to generate the department boards automatically.</p>
+        <button class="btn btn-primary btn-sm" id="btn-go-upload-1">← Go to Smart Ingest</button>
+      </div>
+
+      <div id="live-depts-wrap" style="display:none;">
+        <div class="dept-grid" id="dept-cards-grid"></div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Auto-Armed Guardrail Rules</h3>
+              <p class="card-sub">Automated actions triggered directly by the anomalies found in your uploaded files</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table id="auto-rules-table"></table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: STITCHED DATA & AUTO-FIX TOOLS -->
+    <section id="view-tools" class="view">
+      <div class="view-header">
+        <div>
+          <h1>Stitched Data Explorer &amp; Live Auto-Fix Tools</h1>
+          <p>Inspect unified records stitched across files (<code>order_id</code> + <code>phone/email</code> fallback) and test the automated prevention tools.</p>
+        </div>
+      </div>
+
+      <div id="empty-state-tools" class="card" style="text-align:center;padding:30px 24px;">
+        <h3 style="margin:0 0 6px;">No Uploaded Records Yet</h3>
+        <p class="text-muted" style="margin:0 0 14px;">Upload client files in Tab 1 to explore your auto-stitched unified ledger here.</p>
+        <button class="btn btn-primary btn-sm" id="btn-go-upload-2">← Go to Smart Ingest</button>
+      </div>
+
+      <div id="live-table-wrap" class="card" style="display:none;">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Unified Stitched Ledger (Auto-Joined Across Files)</h3>
+            <p class="card-sub" id="table-subline">Showing live rows from your uploaded files</p>
+          </div>
+          <input id="row-search" class="input" placeholder="Search order, SKU, channel, creative..." style="min-width:240px;">
+        </div>
+        <div class="table-wrap" style="max-height:360px;overflow:auto;">
+          <table id="live-data-table"></table>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Pre-Launch Creative Spec Gate</h3>
+              <p class="card-sub">Replaces WhatsApp ad-hoc approvals — blocks misleading claims before Meta spend goes live</p>
+            </div>
+          </div>
+          <div class="toolbar">
+            <button class="btn btn-sm" data-preset="carousel16">16" Agency Carousel</button>
+            <button class="btn btn-sm" data-preset="ananyaReel">Ananya Sunset Reel</button>
+            <button class="btn btn-sm" data-preset="riyaUgc">Riya Petite UGC</button>
+            <button class="btn btn-sm" data-preset="studioClean">Clean Spec Ad</button>
+          </div>
+          <label style="display:block;font-weight:600;font-size:12px;margin-bottom:4px;">Ad Copy / Overlay</label>
+          <textarea id="spec-copy" rows="2" style="width:100%;margin-bottom:8px;" placeholder="Paste ad copy..."></textarea>
+          <label style="display:block;font-weight:600;font-size:12px;margin-bottom:4px;">Visual / Creator Notes</label>
+          <textarea id="spec-visual" rows="2" style="width:100%;margin-bottom:10px;" placeholder="Describe visual/filter/model..."></textarea>
+          <button class="btn btn-primary btn-sm" id="run-spec-check">Run Pre-Launch Spec Check →</button>
+          <div id="spec-result" class="spec-result" style="display:none;"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Pre-Return Interception Widget (Shopify Returns)</h3>
+              <p class="card-sub">Replaces &gt;50% "Didn't like the product" dropdown with instant saves &amp; structured reason tags</p>
+            </div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:10px;">
+            <button class="reason-btn active" data-reason="laptop">💻 Laptop doesn't fit properly <span>→</span></button>
+            <button class="reason-btn" data-reason="colour">🎨 Colour looks different from photos/video <span>→</span></button>
+            <button class="reason-btn" data-reason="bracket">🛍️ Ordered 2 colours to compare (Bracketing) <span>→</span></button>
+            <button class="reason-btn" data-reason="size">📏 Bag feels smaller than expected <span>→</span></button>
+            <button class="reason-btn" data-reason="damaged">📦 Arrived damaged / zip issue <span>→</span></button>
+          </div>
+          <div id="cx-intervention"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Breltz Bags × Hawky.ai — Smart Adaptive Profit Intelligence Prototype</span>
+    <span>Runs 100% locally in browser · Adapts automatically to any client file format.</span>
+  </footer>
+
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js" defer></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

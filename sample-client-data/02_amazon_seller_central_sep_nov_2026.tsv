@@ -1,0 +1,97 @@
+Order_Number	Purchase_Date	ASIN	Product	Status	Buyer_Type	Sales	Return_Reason
+AMZ-3001	2026-09-27	B0VOY40DUF	Voyager 40L Duffle	Retained	Repeat	3699	
+AMZ-3002	2026-09-04	B0VOY40DUF	Voyager 40L Duffle	Retained	Repeat	3699	
+AMZ-3003	2026-09-08	B0COMM28BLK	Commuter 28L - Black	Returned	Repeat	2499	Changed mind
+AMZ-3004	2026-09-12	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3005	2026-09-23	B0VOY40DUF	Voyager 40L Duffle	Retained	First-Time	3699	
+AMZ-3006	2026-09-07	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3007	2026-09-15	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3008	2026-09-11	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3009	2026-09-15	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3010	2026-09-17	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3011	2026-09-19	B0VOY40DUF	Voyager 40L Duffle	Retained	First-Time	3699	
+AMZ-3012	2026-09-14	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3013	2026-09-18	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3014	2026-09-11	B0COMM28BLK	Commuter 28L - Black	Returned	First-Time	2499	Colour slightly different
+AMZ-3015	2026-09-17	B0VOY40DUF	Voyager 40L Duffle	Returned	First-Time	3699	Colour slightly different
+AMZ-3016	2026-09-25	B0VOY40DUF	Voyager 40L Duffle	Returned	First-Time	3699	Size slightly tight
+AMZ-3017	2026-09-22	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3018	2026-09-26	B0COMM28BLK	Commuter 28L - Black	Returned	First-Time	2499	Size slightly tight
+AMZ-3019	2026-09-08	B0COMM28BLK	Commuter 28L - Black	Returned	Repeat	2499	Colour slightly different
+AMZ-3020	2026-09-25	B0VOY40DUF	Voyager 40L Duffle	Returned	First-Time	3699	Size slightly tight
+AMZ-3021	2026-09-01	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3022	2026-09-19	B0VOY40DUF	Voyager 40L Duffle	Retained	Repeat	3699	
+AMZ-3023	2026-09-01	B0VOY40DUF	Voyager 40L Duffle	Returned	First-Time	3699	Size slightly tight
+AMZ-3024	2026-09-14	B0VOY40DUF	Voyager 40L Duffle	Retained	First-Time	3699	
+AMZ-3025	2026-09-17	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3026	2026-09-25	B0VOY40DUF	Voyager 40L Duffle	Retained	First-Time	3699	
+AMZ-3027	2026-09-18	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3028	2026-09-15	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3029	2026-09-10	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3030	2026-09-18	B0COMM28BLK	Commuter 28L - Black	Returned	First-Time	2499	Size slightly tight
+AMZ-3031	2026-09-02	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3032	2026-09-03	B0VOY40DUF	Voyager 40L Duffle	Retained	Repeat	3699	
+AMZ-3101	2026-10-25	B0VOY40DUF	Voyager 40L Duffle	Retained	First-Time	3699	
+AMZ-3102	2026-10-16	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3103	2026-10-26	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3104	2026-10-20	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3105	2026-10-10	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3106	2026-10-03	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3107	2026-10-23	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3108	2026-10-01	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3109	2026-10-02	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3110	2026-10-13	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3111	2026-10-26	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3112	2026-10-03	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3113	2026-10-17	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3114	2026-10-25	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3115	2026-10-11	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3116	2026-10-21	B0VOY40DUF	Voyager 40L Duffle	Retained	Repeat	3699	
+AMZ-3117	2026-10-13	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3118	2026-10-22	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3119	2026-10-09	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3120	2026-10-15	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3121	2026-10-27	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3122	2026-10-22	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3123	2026-10-09	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3124	2026-10-13	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3125	2026-10-25	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3126	2026-10-06	B0VOY40DUF	Voyager 40L Duffle	Retained	Repeat	3699	
+AMZ-3127	2026-10-17	B0COMM28BLK	Commuter 28L - Black	Returned	First-Time	2499	Changed mind
+AMZ-3128	2026-10-05	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3129	2026-10-24	B0VOY40DUF	Voyager 40L Duffle	Retained	Repeat	3699	
+AMZ-3130	2026-10-17	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3131	2026-10-07	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3132	2026-10-26	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3201	2026-11-01	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3202	2026-11-27	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3203	2026-11-26	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3204	2026-11-01	B0VOY40DUF	Voyager 40L Duffle	Retained	First-Time	3699	
+AMZ-3205	2026-11-06	B0VOY40DUF	Voyager 40L Duffle	Retained	Repeat	3699	
+AMZ-3206	2026-11-26	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3207	2026-11-23	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3208	2026-11-12	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3209	2026-11-22	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3210	2026-11-19	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3211	2026-11-15	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3212	2026-11-16	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3213	2026-11-18	B0VOY40DUF	Voyager 40L Duffle	Retained	First-Time	3699	
+AMZ-3214	2026-11-08	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3215	2026-11-28	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3216	2026-11-28	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3217	2026-11-24	B0VOY40DUF	Voyager 40L Duffle	Retained	Repeat	3699	
+AMZ-3218	2026-11-08	B0COMM28BLK	Commuter 28L - Black	Returned	Repeat	2499	Size slightly tight
+AMZ-3219	2026-11-21	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3220	2026-11-17	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3221	2026-11-08	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3222	2026-11-07	B0VOY40DUF	Voyager 40L Duffle	Retained	Repeat	3699	
+AMZ-3223	2026-11-27	B0VOY40DUF	Voyager 40L Duffle	Retained	Repeat	3699	
+AMZ-3224	2026-11-22	B0COMM28BLK	Commuter 28L - Black	Retained	First-Time	2499	
+AMZ-3225	2026-11-14	B0VOY40DUF	Voyager 40L Duffle	Retained	First-Time	3699	
+AMZ-3226	2026-11-03	B0VOY40DUF	Voyager 40L Duffle	Retained	First-Time	3699	
+AMZ-3227	2026-11-16	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3228	2026-11-28	B0VOY40DUF	Voyager 40L Duffle	Retained	First-Time	3699	
+AMZ-3229	2026-11-23	B0VOY40DUF	Voyager 40L Duffle	Retained	First-Time	3699	
+AMZ-3230	2026-11-28	B0VOY40DUF	Voyager 40L Duffle	Retained	First-Time	3699	
+AMZ-3231	2026-11-09	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	
+AMZ-3232	2026-11-21	B0COMM28BLK	Commuter 28L - Black	Retained	Repeat	2499	

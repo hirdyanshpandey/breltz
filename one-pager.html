@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One-Pager — Breltz Bags × Hawky.ai Solutions Proposal</title>
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --brand: #0d9488;
+      --bg: #f8fafc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 13.5px;
+      line-height: 1.5;
+    }
+    .toolbar {
+      background: #0f172a;
+      color: white;
+      padding: 12px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .toolbar a, .toolbar button {
+      font: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 7px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid rgba(255,255,255,0.2);
+      background: rgba(255,255,255,0.08);
+      color: white;
+    }
+    .toolbar button.primary {
+      background: #14b8a6;
+      border-color: #14b8a6;
+      color: #042f2e;
+    }
+    .page {
+      max-width: 880px;
+      margin: 24px auto 48px;
+      background: white;
+      padding: 36px 42px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+    }
+    .doc-header {
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+    }
+    .doc-header h1 {
+      margin: 0 0 4px;
+      font-size: 22px;
+      letter-spacing: -0.02em;
+    }
+    .doc-header p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .doc-meta {
+      text-align: right;
+      font-size: 12px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    h2 {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #0f766e;
+      margin: 18px 0 8px;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 4px;
+    }
+    p { margin: 0 0 9px; }
+    ul { margin: 0 0 10px; padding-left: 18px; }
+    li { margin-bottom: 5px; }
+    .callout {
+      background: #f0fdfa;
+      border-left: 4px solid var(--brand);
+      padding: 10px 14px;
+      border-radius: 0 8px 8px 0;
+      margin: 10px 0 14px;
+      font-size: 13.5px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 12px;
+      font-size: 12.5px;
+    }
+    th, td {
+      border: 1px solid #e2e8f0;
+      padding: 7px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #f8fafc; font-weight: 700; }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    @media print {
+      body { background: white; font-size: 11.5px; }
+      .toolbar { display: none; }
+      .page { margin: 0; border: none; box-shadow: none; padding: 14px 18px; max-width: 100%; }
+      h2 { margin-top: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span><strong>One-Pager</strong> · Breltz Bags PM / FDE Assignment</span>
+    <div style="display:flex;gap:8px;">
+      <a href="index.html">← Back to Interactive Prototype</a>
+      <button class="primary" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <article class="page">
+    <header class="doc-header">
+      <div>
+        <h1>Solving Breltz Bags' Margin Crisis Without Killing Growth</h1>
+        <p>Closed-Loop Creative Return Attribution, Expectation Guardrails &amp; Pre-Return Interception</p>
+      </div>
+      <div class="doc-meta">
+        <strong>Client:</strong> Breltz Bags (₹38 Cr D2C)<br>
+        <strong>Role:</strong> PM / Forward Deployed Engineer
+      </div>
+    </header>
+
+    <h2>1. The Real Problem (Reading Between the Lines)</h2>
+    <div class="callout">
+      <strong>Core Diagnosis:</strong> Breltz does <em>not</em> have a manufacturing quality problem or merely a COD problem. It is trapped in an <strong>Expectation-Setting &amp; Ad-Feedback Doom Loop</strong> where its highest-converting Meta creatives generate the highest post-delivery returns—and Meta's algorithm keeps scaling them because refund data never flows back.
+    </div>
+    <p>While revenue grew 40% YoY to ₹38 Cr, contribution margin collapsed from <strong>22% to 9%</strong>. Leadership is flying blind on gut feelings (Ops suspects the Ludhiana vendor; Growth blames COD; CX suspects sizing) because order, return, QC, ticket, and ad data live in disconnected silos ("four tabs open"). Meanwhile, the headline "30% return rate" conflates <strong>COD RTO</strong> (~17–18% of 35% COD orders) with <strong>post-delivery customer-initiated returns (CIR)</strong> (21–22% Website, 31% Myntra, 13–14% Amazon), masking the true leak.</p>
+
+    <h2>2. Grounded Evidence from the Discovery Call</h2>
+    <ul>
+      <li><strong>Disproved quality hypothesis:</strong> Warehouse QC shows <strong>75–80% of Commuter 28L returns are Grade A unused</strong> (tags intact, zips/stitching fine; only 4–5% damaged in transit). Stricter vendor QC moved nothing.</li>
+      <li><strong>The Meta Gross ROAS doom loop:</strong> Meta takes ₹28L/mo (~60% of ad spend), scaled on Day-0 Gross ROAS (&gt;3x) with <strong>zero refund events sent back via CAPI</strong>. The two top-scaled ads since April (4.5–5x Gross ROAS) directly manufacture returns: (a) <strong>Riya's UGC video</strong> (petite creator + 13" MacBook Air + lunchbox makes the 28L bag look huge), (b) <strong>Agency Carousel</strong> (copy changed in March to <em>"Fits up to 16-inch laptops"</em> via WhatsApp without Product sign-off, though Commuter 28L is officially 15.6"), and (c) <strong>Ananya's Goa sunset reel</strong> (warm filter distorts Dusty Rose/Sage Green colours).</li>
+      <li><strong>The Amazon natural experiment:</strong> Amazon CIR is <strong>13–14%</strong> vs Website <strong>21–22%</strong> and Myntra <strong>31%</strong>. Why? Amazon has 2,400 reviews, customer photos, and a visual person-scale dimension chart. The Website hides dimensions as cm text in a Specifications tab and an unread PDF; <strong>Myntra still displays the old Commuter 30L photos (zip-in sleeve) and 30L title</strong> while shipping the slimmer 28L.</li>
+      <li><strong>Hidden cost &amp; blind reason capture:</strong> Every return costs ₹140–180 reverse pickup + sunk forward shipping + QC/repack + 12% liquidated at 40% off—plus <strong>300 units stuck in 8–10 day reverse transit causing Commuter 28L stock-outs</strong>. Over 50% of returners pick <em>"Didn't like the product"</em>, while actual complaints live unlinked in Freshdesk tickets and phone Google Sheets. Free prepaid returns (added last Diwali, +18% conversion) also triggered 2-colour bracketing.</li>
+    </ul>
+
+    <h2>3. Options Considered &amp; Why We Chose This Solution</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:24%">Option</th>
+          <th style="width:38%">Pros</th>
+          <th style="width:38%">Trade-offs / Why Not Standalone</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>A. Policy Clampdown</strong><br>(Charge return fees, kill COD)</td>
+          <td>Fastest way to deter bracketing and COD RTO.</td>
+          <td><strong>Rejected:</strong> Violates Aditya's constraint ("don't kill growth"). Free returns lifted conversion +18%; ₹49 COD fee already hurt conversion.</td>
+        </tr>
+        <tr>
+          <td><strong>B. Static BI Dashboard</strong><br>(Join sheets &amp; show ROAS)</td>
+          <td>Gives Monday meetings numbers instead of gut feelings.</td>
+          <td><strong>Insufficient:</strong> Reporting alone doesn't fix Meta's algorithm, stop misleading agency copy, or intercept saveable returns.</td>
+        </tr>
+        <tr>
+          <td><strong>C. Closed-Loop Return &amp; Profit Intelligence (Chosen)</strong></td>
+          <td>Unifies order-level profit, feeds refunds back to Meta CAPI, gates misleading creatives pre-launch, and intercepts returns with instant exchanges.</td>
+          <td>Requires 2–3 weeks of FDE integration + honest attribution confidence tiers (since ~60% of Shopify orders lack UTMs). Paired with Day-1 zero-code fixes (Myntra 30L listing, 16" copy, PDP scale visual).</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>4. Zero-Manual Automation Architecture ("Where Product Moves, Money Moves")</h2>
+    <p>To eliminate "four tabs open," manual CSVs, and Monday-morning panic, every product and rupee movement flows through a <strong>3-layer automated pipeline</strong> that connects all 5 departments to one verified source of truth:</p>
+    <div class="two-col">
+      <div>
+        <p><strong>Layer 1 — Automated Data Ingestion (Weeks 1–2):</strong> Real-time webhooks &amp; hourly API connectors pull Shopify orders/UTMs, Unicommerce returns/inventory, Shiprocket reverse transit, Warehouse barcode QC scans (replacing Google Sheets), Freshdesk tickets, and Meta/Google/Amazon ad spend into one <strong>Unified Order Profit Ledger</strong>—joined automatically on <code>order_id</code> (phone fallback) with honest attribution tiers (<em>Verified</em>, <em>Modeled</em>, <em>Unattributed</em>).</p>
+        <p><strong>Layer 2 — Automated Evaluation &amp; Root-Cause Engine (Weeks 2–4):</strong> Computes live order-level net contribution (Revenue − COGS − Ad CAC − Forward/Reverse Ship − QC − Write-down), automatically separates <strong>COD RTO</strong> vs <strong>CIR</strong> vs <strong>Transit Damage</strong>, runs Freshdesk NLP reason clustering, and flags channel/creative anomalies (e.g., Myntra 31% vs Amazon 13.5%).</p>
+      </div>
+      <div>
+        <p><strong>Layer 3 — Cross-Department Auto-Fix Loop (Weeks 2–6):</strong></p>
+        <ul>
+          <li><strong>Growth:</strong> Auto-fires <strong>Meta CAPI refund events</strong>, auto-caps negative-Net-ROAS creatives, and enforces a <strong>Pre-Launch Spec Gate</strong> (blocks 16" claims &amp; colour-distorting filters).</li>
+          <li><strong>Ops &amp; Product:</strong> Barcode QC auto-updates P&amp;L; stock-out shield prioritizes reverse-transit QC; catalog anomalies auto-open fix tickets with exact ₹/mo leak (starting with Day-1 Myntra 30L→28L &amp; Website PDP scale fixes).</li>
+          <li><strong>CX &amp; CEO:</strong> <strong>Pre-Return Interception</strong> auto-serves 15s fit guides &amp; 1-click swaps while syncing structured tags; CEO receives an automated daily P&amp;L digest (Spend → Margin → Top ₹ Leaks → Auto-Executed Fixes).</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>5. Success Metrics (2-Quarter Targets)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>North Star / Guardrail Metric</th>
+          <th>Baseline</th>
+          <th>2-Quarter Target</th>
+          <th>How We Know It's Working</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Website Customer-Initiated Return Rate (CIR)</strong></td>
+          <td>21–22%</td>
+          <td><strong>&lt; 12.0%</strong></td>
+          <td>Tracked separately from COD RTO in Unicommerce</td>
+        </tr>
+        <tr>
+          <td><strong>Contribution Margin</strong></td>
+          <td>9.0%</td>
+          <td><strong>≥ 18.0%</strong></td>
+          <td>Order-level ledger (incl. reverse pickup, QC &amp; write-down)</td>
+        </tr>
+        <tr>
+          <td><strong>True Net ROAS (Post-Return)</strong></td>
+          <td>Unmeasured</td>
+          <td><strong>≥ 3.0x Net</strong></td>
+          <td>Spend reallocated from high-return ads without cutting total growth</td>
+        </tr>
+        <tr>
+          <td><strong>Pre-Return Interception Save Rate</strong></td>
+          <td>0%</td>
+          <td><strong>25–35%</strong></td>
+          <td>% of return intents converted to kept bag or instant exchange</td>
+        </tr>
+        <tr>
+          <td><strong>"Didn't Like Product" Share &amp; Stock-Out Days</strong></td>
+          <td>&gt;50% / 300 units stuck</td>
+          <td><strong>&lt; 10% / &lt; 100 units</strong></td>
+          <td>Structured reason capture + faster inventory release</td>
+        </tr>
+      </tbody>
+    </table>
+  </article>
+</body>
+</html>

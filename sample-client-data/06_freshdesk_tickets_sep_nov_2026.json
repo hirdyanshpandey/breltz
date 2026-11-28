@@ -1,0 +1,193 @@
+[
+  {
+    "ticket_id": "FD-4100",
+    "created_at": "2026-09-19",
+    "order_id": "BR-7019",
+    "customer_phone": "9898903858",
+    "channel": "Email",
+    "message": "My 16-inch MacBook barely zips, the ad clearly said fits 16-inch laptops."
+  },
+  {
+    "ticket_id": "FD-4101",
+    "created_at": "2026-09-11",
+    "customer_phone": "9873037985",
+    "channel": "WhatsApp",
+    "message": "Bag feels smaller than expected for office use."
+  },
+  {
+    "ticket_id": "FD-4102",
+    "created_at": "2026-09-09",
+    "customer_phone": "9830857827",
+    "channel": "WhatsApp",
+    "message": "My 16-inch MacBook barely zips, the ad clearly said fits 16-inch laptops."
+  },
+  {
+    "ticket_id": "FD-4103",
+    "created_at": "2026-09-04",
+    "order_id": "BR-7044",
+    "customer_phone": "9847917371",
+    "channel": "WhatsApp",
+    "message": "I saw the girl put her laptop and lunchbox and bottle in the video, mine does not fit like that."
+  },
+  {
+    "ticket_id": "FD-4104",
+    "created_at": "2026-09-01",
+    "customer_phone": "9868087807",
+    "channel": "WhatsApp",
+    "message": "Bag feels smaller than expected for office use."
+  },
+  {
+    "ticket_id": "FD-4105",
+    "created_at": "2026-09-25",
+    "order_id": "BR-7057",
+    "customer_phone": "9893263125",
+    "channel": "Email",
+    "message": "My 16-inch MacBook barely zips, the ad clearly said fits 16-inch laptops."
+  },
+  {
+    "ticket_id": "FD-4106",
+    "created_at": "2026-09-12",
+    "customer_phone": "9885584739",
+    "channel": "WhatsApp",
+    "message": "I saw the girl put her laptop and lunchbox and bottle in the video, mine does not fit like that."
+  },
+  {
+    "ticket_id": "FD-4107",
+    "created_at": "2026-09-08",
+    "order_id": "BR-7081",
+    "customer_phone": "9887479960",
+    "channel": "WhatsApp",
+    "message": "Dusty Rose colour looks brown in person, totally different from the Goa sunset reel filter."
+  },
+  {
+    "ticket_id": "FD-4108",
+    "created_at": "2026-09-10",
+    "order_id": "BR-7082",
+    "customer_phone": "9840676181",
+    "channel": "WhatsApp",
+    "message": "Bag feels smaller than expected for office use."
+  },
+  {
+    "ticket_id": "FD-4109",
+    "created_at": "2026-10-24",
+    "customer_phone": "9837780345",
+    "channel": "Email",
+    "message": "I saw the girl put her laptop and lunchbox and bottle in the video, mine does not fit like that."
+  },
+  {
+    "ticket_id": "FD-4110",
+    "created_at": "2026-10-21",
+    "order_id": "BR-7110",
+    "customer_phone": "9819466274",
+    "channel": "WhatsApp",
+    "message": "My 16-inch MacBook barely zips, the ad clearly said fits 16-inch laptops."
+  },
+  {
+    "ticket_id": "FD-4111",
+    "created_at": "2026-10-24",
+    "order_id": "BR-7121",
+    "customer_phone": "9872589468",
+    "channel": "WhatsApp",
+    "message": "Sage Green looks more grey than green in normal lighting."
+  },
+  {
+    "ticket_id": "FD-4112",
+    "created_at": "2026-10-05",
+    "order_id": "BR-7125",
+    "customer_phone": "9874374644",
+    "channel": "WhatsApp",
+    "message": "My 16-inch MacBook barely zips, the ad clearly said fits 16-inch laptops."
+  },
+  {
+    "ticket_id": "FD-4113",
+    "created_at": "2026-10-12",
+    "order_id": "BR-7127",
+    "customer_phone": "9862607407",
+    "channel": "Email",
+    "message": "Bag feels smaller than expected for office use."
+  },
+  {
+    "ticket_id": "FD-4114",
+    "created_at": "2026-10-28",
+    "order_id": "BR-7130",
+    "customer_phone": "9867366185",
+    "channel": "WhatsApp",
+    "message": "My 16-inch MacBook barely zips, the ad clearly said fits 16-inch laptops."
+  },
+  {
+    "ticket_id": "FD-4115",
+    "created_at": "2026-10-20",
+    "order_id": "BR-7134",
+    "customer_phone": "9865695812",
+    "channel": "WhatsApp",
+    "message": "Dusty Rose colour looks brown in person, totally different from the Goa sunset reel filter."
+  },
+  {
+    "ticket_id": "FD-4116",
+    "created_at": "2026-10-23",
+    "customer_phone": "9827485229",
+    "channel": "WhatsApp",
+    "message": "Bag feels smaller than expected for office use."
+  },
+  {
+    "ticket_id": "FD-4117",
+    "created_at": "2026-10-02",
+    "order_id": "BR-7148",
+    "customer_phone": "9830158362",
+    "channel": "Email",
+    "message": "Dusty Rose colour looks brown in person, totally different from the Goa sunset reel filter."
+  },
+  {
+    "ticket_id": "FD-4118",
+    "created_at": "2026-10-14",
+    "order_id": "BR-7150",
+    "customer_phone": "9849023895",
+    "channel": "WhatsApp",
+    "message": "Bag feels smaller than expected for office use."
+  },
+  {
+    "ticket_id": "FD-4119",
+    "created_at": "2026-10-25",
+    "customer_phone": "9882639740",
+    "channel": "Email",
+    "message": "I saw the girl put her laptop and lunchbox and bottle in the video, mine does not fit like that."
+  },
+  {
+    "ticket_id": "FD-4120",
+    "created_at": "2026-11-20",
+    "customer_phone": "9868792239",
+    "channel": "Email",
+    "message": "Bag feels smaller than expected for office use."
+  },
+  {
+    "ticket_id": "FD-4121",
+    "created_at": "2026-11-27",
+    "order_id": "BR-7210",
+    "customer_phone": "9894467373",
+    "channel": "Email",
+    "message": "I saw the girl put her laptop and lunchbox and bottle in the video, mine does not fit like that."
+  },
+  {
+    "ticket_id": "FD-4122",
+    "created_at": "2026-11-15",
+    "order_id": "BR-7227",
+    "customer_phone": "9866553842",
+    "channel": "Email",
+    "message": "Received bag with zipper damage in transit."
+  },
+  {
+    "ticket_id": "FD-4123",
+    "created_at": "2026-11-21",
+    "customer_phone": "9833608195",
+    "channel": "WhatsApp",
+    "message": "Bag feels smaller than expected for office use."
+  },
+  {
+    "ticket_id": "FD-4124",
+    "created_at": "2026-11-28",
+    "order_id": "BR-7242",
+    "customer_phone": "9855068902",
+    "channel": "Email",
+    "message": "My 16-inch MacBook barely zips, the ad clearly said fits 16-inch laptops."
+  }
+]

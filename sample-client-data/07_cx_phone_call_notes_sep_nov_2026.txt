@@ -1,0 +1,11 @@
+Call_Date|Customer_Phone|Order_ID|Notes
+2026-09-08|9864176255|BR-7064|Customer called saying laptop compartment feels tight on 16 inch laptop
+2026-10-28|9816661244||Customer unreachable on COD delivery attempt (RTO)
+2026-10-09|9886731416||Customer unreachable on COD delivery attempt (RTO)
+2026-10-06|9812541406||Customer unreachable on COD delivery attempt (RTO)
+2026-11-14|9897094005||Customer unreachable on COD delivery attempt (RTO)
+2026-11-12|9866090858||Customer called saying laptop compartment feels tight on 16 inch laptop
+2026-11-01|9835800274||Customer called saying laptop compartment feels tight on 16 inch laptop
+2026-11-14|9879759396||Customer called saying laptop compartment feels tight on 16 inch laptop
+2026-11-24|9814223493||Customer called saying laptop compartment feels tight on 16 inch laptop
+2026-11-20|9846356617||Customer unreachable on COD delivery attempt (RTO)

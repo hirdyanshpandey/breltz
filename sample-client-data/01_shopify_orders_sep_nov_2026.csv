@@ -1,0 +1,245 @@
+Name,Created_at,SKU,Variant,Channel,Financial_Payment,Status,Customer_Type,Total,Discount_Code,Landing_Site,Post_Purchase_Survey,Customer_Phone
+BR-7001,2026-09-08,Commuter 28L,Black,Corporate & Pop-ups,Prepaid,Retained,Repeat,24990,,,,9817931253
+BR-7002,2026-09-07,Commuter 28L,Black,Corporate & Pop-ups,Prepaid,Retained,Repeat,24990,,,,9843809417
+BR-7003,2026-09-13,Junior School Pack 18L,Teal,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9820661400
+BR-7004,2026-09-24,Junior School Pack 18L,Teal,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9854970905
+BR-7005,2026-09-17,Junior School Pack 18L,Teal,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9818167513
+BR-7006,2026-09-26,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9890052205
+BR-7007,2026-09-16,Junior School Pack 18L,Teal,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9833307011
+BR-7008,2026-09-05,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9884645523
+BR-7009,2026-09-01,Junior School Pack 18L,Teal,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9858355988
+BR-7010,2026-09-20,Junior School Pack 18L,Teal,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9844268227
+BR-7011,2026-09-20,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9874675626
+BR-7012,2026-09-03,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9827243471
+BR-7013,2026-09-22,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9863434841
+BR-7014,2026-09-07,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9834485351
+BR-7015,2026-09-10,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9889457949
+BR-7016,2026-09-25,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9862409064
+BR-7017,2026-09-04,Junior School Pack 18L,Navy,Website (Shopify),COD,Retained,Repeat,1499,,,Facebook,9898197315
+BR-7018,2026-09-14,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,First-Time,2499,,Google PMax Brand,Instagram,9828870680
+BR-7019,2026-09-19,Voyager 40L Duffle,Black,Website (Shopify),Prepaid,Returned,First-Time,3699,,,Google,9898903858
+BR-7020,2026-09-08,Commuter 28L,Dusty Rose,Website (Shopify),COD,Retained,First-Time,2499,ANANYA15,,,9846347654
+BR-7021,2026-09-12,Junior School Pack 18L,Teal,Website (Shopify),COD,Retained,First-Time,1499,,,,9894239382
+BR-7022,2026-09-23,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,RIYA15,,Google,9837792811
+BR-7023,2026-09-19,Voyager 40L Duffle,Black,Website (Shopify),Prepaid,Retained,First-Time,3699,,,,9852099578
+BR-7024,2026-09-18,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,Repeat,2499,RIYA15,,Friend or family,9880636735
+BR-7025,2026-09-01,Commuter 28L,Black,Website (Shopify),COD,Retained,First-Time,2499,,,,9846675833
+BR-7026,2026-09-11,Junior School Pack 18L,Teal,Website (Shopify),Prepaid,Returned,First-Time,1499,,Studio Spec Video,Facebook,9873037985
+BR-7027,2026-09-20,Voyager 40L Duffle,Olive,Website (Shopify),COD,Retained,First-Time,3699,,,,9848366140
+BR-7028,2026-09-17,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,,Agency 16-inch Carousel,,9856478797
+BR-7029,2026-09-17,Commuter 28L,Sage Green,Website (Shopify),COD,RTO,First-Time,2499,,,,9820679331
+BR-7030,2026-09-25,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,First-Time,2499,,,,9887173845
+BR-7031,2026-09-22,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,Repeat,2499,,,,9831435426
+BR-7032,2026-09-07,Voyager 40L Duffle,Black,Website (Shopify),COD,Retained,First-Time,3699,,Agency 16-inch Carousel,Friend or family,9818227297
+BR-7033,2026-09-09,Voyager 40L Duffle,Olive,Website (Shopify),COD,Returned,First-Time,3699,,,,9830857827
+BR-7034,2026-09-21,Voyager 40L Duffle,Black,Website (Shopify),COD,Retained,First-Time,3699,,,Google,9834935601
+BR-7035,2026-09-13,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,ANANYA15,Ananya Sunset Reel,,9856250246
+BR-7036,2026-09-08,Commuter 28L,Dusty Rose,Website (Shopify),COD,RTO,Repeat,2499,,,Instagram,9893612431
+BR-7037,2026-09-22,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,RIYA15,Riya UGC Video,YouTube,9850528076
+BR-7038,2026-09-14,Commuter 28L,Dusty Rose,Website (Shopify),COD,Retained,First-Time,2499,,Google PMax Brand,Facebook,9849831070
+BR-7039,2026-09-28,Voyager 40L Duffle,Olive,Website (Shopify),Prepaid,Retained,First-Time,3699,RIYA15,,Google,9847372095
+BR-7040,2026-09-10,Junior School Pack 18L,Teal,Website (Shopify),COD,Retained,First-Time,1499,,Studio Spec Video,,9821295031
+BR-7041,2026-09-09,Commuter 28L,Black,Website (Shopify),COD,Retained,First-Time,2499,,,,9865006011
+BR-7042,2026-09-02,Voyager 40L Duffle,Black,Website (Shopify),COD,Retained,First-Time,3699,,Google PMax Brand,,9860052467
+BR-7043,2026-09-09,Commuter 28L,Dusty Rose,Website (Shopify),COD,Retained,Repeat,2499,RIYA15,,,9888729786
+BR-7044,2026-09-04,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Returned,First-Time,2499,RIYA15,,YouTube,9847917371
+BR-7045,2026-09-22,Commuter 28L,Dusty Rose,Website (Shopify),COD,Retained,Repeat,2499,ANANYA15,,,9848932508
+BR-7046,2026-09-22,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,,Studio Spec Video,,9832625013
+BR-7047,2026-09-26,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,,,YouTube,9892731875
+BR-7048,2026-09-22,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,Repeat,2499,RIYA15,,Google,9877504019
+BR-7049,2026-09-16,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,,Studio Spec Video,Friend or family,9896481867
+BR-7050,2026-09-05,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,,,Friend or family,9872027892
+BR-7051,2026-09-01,Voyager 40L Duffle,Olive,Website (Shopify),COD,Returned,First-Time,3699,,Google PMax Brand,,9868087807
+BR-7052,2026-09-10,Voyager 40L Duffle,Olive,Website (Shopify),Prepaid,Retained,First-Time,3699,ANANYA15,,Instagram,9876653159
+BR-7053,2026-09-08,Junior School Pack 18L,Navy,Website (Shopify),Prepaid,Retained,First-Time,1499,,,Influencer,9885299147
+BR-7054,2026-09-07,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,First-Time,2499,,,YouTube,9893195928
+BR-7055,2026-09-05,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,ANANYA15,Ananya Sunset Reel,Influencer,9899161377
+BR-7056,2026-09-15,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,RIYA15,,Friend or family,9876415230
+BR-7057,2026-09-25,Commuter 28L,Black,Website (Shopify),Prepaid,Returned,First-Time,2499,,Agency 16-inch Carousel,Google,9893263125
+BR-7058,2026-09-26,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,First-Time,2499,,Studio Spec Video,Google,9863982079
+BR-7059,2026-09-11,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Returned,First-Time,2499,RIYA15,Riya UGC Video,,9855880544
+BR-7060,2026-09-11,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,RIYA15,Riya UGC Video,,9855880544
+BR-7061,2026-09-08,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Returned,First-Time,2499,,,YouTube,9861212281
+BR-7062,2026-09-03,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,First-Time,2499,,Ananya Sunset Reel,YouTube,9827438317
+BR-7063,2026-09-05,Commuter 28L,Dusty Rose,Website (Shopify),COD,RTO,First-Time,2499,ANANYA15,,,9889888881
+BR-7064,2026-09-08,Voyager 40L Duffle,Olive,Website (Shopify),Prepaid,Returned,First-Time,3699,ANANYA15,,,9864176255
+BR-7065,2026-09-22,Voyager 40L Duffle,Black,Website (Shopify),COD,Retained,First-Time,3699,,Studio Spec Video,Facebook,9885777912
+BR-7066,2026-09-10,Junior School Pack 18L,Teal,Website (Shopify),Prepaid,Retained,First-Time,1499,RIYA15,Riya UGC Video,Instagram,9846095475
+BR-7067,2026-09-05,Commuter 28L,Black,Website (Shopify),COD,RTO,First-Time,2499,,,YouTube,9855186856
+BR-7068,2026-09-09,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,Repeat,2499,,Agency 16-inch Carousel,Google,9820037877
+BR-7069,2026-09-01,Voyager 40L Duffle,Black,Website (Shopify),COD,Retained,Repeat,3699,RIYA15,,,9899753769
+BR-7070,2026-09-03,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,,Studio Spec Video,YouTube,9888652737
+BR-7071,2026-09-21,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,Repeat,2499,,,,9832794064
+BR-7072,2026-09-14,Junior School Pack 18L,Teal,Website (Shopify),Prepaid,Retained,First-Time,1499,,,Influencer,9881947871
+BR-7073,2026-09-06,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,Repeat,2499,,Google PMax Brand,,9846953514
+BR-7074,2026-09-01,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,ANANYA15,,Instagram,9848242450
+BR-7075,2026-09-08,Junior School Pack 18L,Teal,Website (Shopify),Prepaid,Retained,First-Time,1499,,Agency 16-inch Carousel,Influencer,9855276332
+BR-7076,2026-09-26,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,,,Friend or family,9882336583
+BR-7077,2026-09-13,Commuter 28L,Sage Green,Website (Shopify),COD,Retained,First-Time,2499,,,,9873494176
+BR-7078,2026-09-18,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,RIYA15,,,9821051540
+BR-7079,2026-09-12,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Returned,First-Time,2499,RIYA15,Riya UGC Video,Friend or family,9885584739
+BR-7080,2026-09-12,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,RIYA15,Riya UGC Video,Friend or family,9885584739
+BR-7081,2026-09-08,Junior School Pack 18L,Navy,Website (Shopify),Prepaid,Returned,First-Time,1499,ANANYA15,Ananya Sunset Reel,YouTube,9887479960
+BR-7082,2026-09-10,Commuter 28L,Black,Website (Shopify),Prepaid,Returned,First-Time,2499,,,Influencer,9840676181
+BR-7083,2026-10-09,Commuter 28L,Black,Corporate & Pop-ups,Prepaid,Retained,Repeat,24990,,,,9830588538
+BR-7084,2026-10-09,Commuter 28L,Black,Corporate & Pop-ups,Prepaid,Retained,Repeat,24990,,,,9890867198
+BR-7085,2026-10-18,Commuter 28L,Black,Corporate & Pop-ups,Prepaid,Retained,Repeat,24990,,,,9867411550
+BR-7086,2026-10-22,Commuter 28L,Black,Corporate & Pop-ups,Prepaid,Retained,Repeat,24990,,,,9843996903
+BR-7087,2026-10-26,Commuter 28L,Black,Corporate & Pop-ups,Prepaid,Retained,Repeat,24990,,,,9850536416
+BR-7088,2026-10-07,Commuter 28L,Black,Corporate & Pop-ups,Prepaid,Retained,Repeat,24990,,,,9855439678
+BR-7089,2026-10-22,Commuter 28L,Black,Corporate & Pop-ups,Prepaid,Retained,Repeat,24990,,,,9897558544
+BR-7090,2026-10-24,Commuter 28L,Black,Corporate & Pop-ups,Prepaid,Retained,Repeat,24990,,,,9815754419
+BR-7091,2026-10-05,Junior School Pack 18L,Teal,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9826413289
+BR-7092,2026-10-26,Junior School Pack 18L,Teal,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9838461812
+BR-7093,2026-10-24,Junior School Pack 18L,Teal,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9822008793
+BR-7094,2026-10-20,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9884290855
+BR-7095,2026-10-10,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9853023945
+BR-7096,2026-10-04,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9842797972
+BR-7097,2026-10-20,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9856520303
+BR-7098,2026-10-08,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9846439312
+BR-7099,2026-10-15,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,,Agency 16-inch Carousel,Friend or family,9881779273
+BR-7100,2026-10-25,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,,,Facebook,9858280926
+BR-7101,2026-10-04,Voyager 40L Duffle,Black,Website (Shopify),Prepaid,Retained,First-Time,3699,ANANYA15,Ananya Sunset Reel,,9887856935
+BR-7102,2026-10-28,Commuter 28L,Sage Green,Website (Shopify),COD,RTO,First-Time,2499,,,Friend or family,9841733893
+BR-7103,2026-10-15,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,,Studio Spec Video,,9860691285
+BR-7104,2026-10-25,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,Repeat,2499,,Riya UGC Video,,9847384208
+BR-7105,2026-10-13,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,First-Time,2499,,,Influencer,9862667957
+BR-7106,2026-10-18,Voyager 40L Duffle,Olive,Website (Shopify),Prepaid,Retained,First-Time,3699,,,,9894457325
+BR-7107,2026-10-22,Voyager 40L Duffle,Olive,Website (Shopify),Prepaid,Returned,First-Time,3699,,,,9848929820
+BR-7108,2026-10-24,Commuter 28L,Black,Website (Shopify),COD,Returned,First-Time,2499,RIYA15,Riya UGC Video,YouTube,9837780345
+BR-7109,2026-10-10,Commuter 28L,Dusty Rose,Website (Shopify),COD,Retained,First-Time,2499,,Agency 16-inch Carousel,,9889105442
+BR-7110,2026-10-21,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Returned,First-Time,2499,,,Influencer,9819466274
+BR-7111,2026-10-28,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,First-Time,2499,,,Instagram,9848804150
+BR-7112,2026-10-25,Commuter 28L,Black,Website (Shopify),COD,Retained,First-Time,2499,,,Facebook,9862158337
+BR-7113,2026-10-15,Voyager 40L Duffle,Olive,Website (Shopify),COD,Retained,Repeat,3699,,,,9834434711
+BR-7114,2026-10-02,Junior School Pack 18L,Navy,Website (Shopify),Prepaid,Retained,First-Time,1499,RIYA15,Riya UGC Video,Instagram,9874496848
+BR-7115,2026-10-08,Commuter 28L,Dusty Rose,Website (Shopify),COD,RTO,First-Time,2499,,Google PMax Brand,,9832788581
+BR-7116,2026-10-18,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,,,,9870443140
+BR-7117,2026-10-12,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,First-Time,2499,,,,9820366020
+BR-7118,2026-10-22,Voyager 40L Duffle,Olive,Website (Shopify),Prepaid,Retained,First-Time,3699,,Google PMax Brand,Friend or family,9879915780
+BR-7119,2026-10-13,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,First-Time,2499,,Studio Spec Video,,9862107499
+BR-7120,2026-10-14,Commuter 28L,Black,Website (Shopify),COD,Retained,Repeat,2499,ANANYA15,,,9831060101
+BR-7121,2026-10-24,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Returned,First-Time,2499,,,,9872589468
+BR-7122,2026-10-24,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,,,,9872589468
+BR-7123,2026-10-23,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,Repeat,2499,,Riya UGC Video,,9859982126
+BR-7124,2026-10-20,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,,,,9879388904
+BR-7125,2026-10-05,Commuter 28L,Dusty Rose,Website (Shopify),COD,Returned,First-Time,2499,,,,9874374644
+BR-7126,2026-10-19,Commuter 28L,Sage Green,Website (Shopify),COD,Returned,First-Time,2499,,,Facebook,9893822997
+BR-7127,2026-10-12,Commuter 28L,Black,Website (Shopify),COD,Returned,First-Time,2499,,Google PMax Brand,Influencer,9862607407
+BR-7128,2026-10-19,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Returned,First-Time,2499,,Agency 16-inch Carousel,,9853271285
+BR-7129,2026-10-17,Voyager 40L Duffle,Olive,Website (Shopify),COD,Retained,First-Time,3699,,,,9828353671
+BR-7130,2026-10-28,Voyager 40L Duffle,Black,Website (Shopify),Prepaid,Returned,First-Time,3699,,,Google,9867366185
+BR-7131,2026-10-23,Commuter 28L,Sage Green,Website (Shopify),COD,Retained,First-Time,2499,,,Google,9812584447
+BR-7132,2026-10-23,Commuter 28L,Black,Website (Shopify),COD,Retained,Repeat,2499,,,Influencer,9877661603
+BR-7133,2026-10-13,Junior School Pack 18L,Teal,Website (Shopify),Prepaid,Retained,Repeat,1499,,Google PMax Brand,,9875301968
+BR-7134,2026-10-20,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Returned,First-Time,2499,ANANYA15,Ananya Sunset Reel,Friend or family,9865695812
+BR-7135,2026-10-28,Voyager 40L Duffle,Black,Website (Shopify),COD,RTO,First-Time,3699,,Studio Spec Video,,9816661244
+BR-7136,2026-10-23,Commuter 28L,Black,Website (Shopify),COD,Returned,First-Time,2499,,Studio Spec Video,Facebook,9827485229
+BR-7137,2026-10-14,Commuter 28L,Sage Green,Website (Shopify),COD,Retained,Repeat,2499,RIYA15,,Google,9890078942
+BR-7138,2026-10-28,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,,Ananya Sunset Reel,Friend or family,9867357520
+BR-7139,2026-10-03,Commuter 28L,Dusty Rose,Website (Shopify),COD,Retained,First-Time,2499,,,,9886494167
+BR-7140,2026-10-07,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,First-Time,2499,,,,9833283767
+BR-7141,2026-10-28,Voyager 40L Duffle,Olive,Website (Shopify),Prepaid,Returned,First-Time,3699,,Ananya Sunset Reel,Friend or family,9838023806
+BR-7142,2026-10-20,Voyager 40L Duffle,Black,Website (Shopify),COD,Returned,First-Time,3699,,,YouTube,9898308458
+BR-7143,2026-10-27,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,RIYA15,,,9818234617
+BR-7144,2026-10-03,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,,,,9837110144
+BR-7145,2026-10-06,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,,,Google,9854816947
+BR-7146,2026-10-09,Commuter 28L,Sage Green,Website (Shopify),COD,RTO,First-Time,2499,,Studio Spec Video,Influencer,9886731416
+BR-7147,2026-10-10,Voyager 40L Duffle,Olive,Website (Shopify),Prepaid,Retained,First-Time,3699,,,Friend or family,9824827197
+BR-7148,2026-10-02,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Returned,First-Time,2499,,,Google,9830158362
+BR-7149,2026-10-04,Commuter 28L,Black,Website (Shopify),COD,Retained,First-Time,2499,,Studio Spec Video,,9864168541
+BR-7150,2026-10-14,Voyager 40L Duffle,Olive,Website (Shopify),Prepaid,Returned,First-Time,3699,,,,9849023895
+BR-7151,2026-10-06,Commuter 28L,Dusty Rose,Website (Shopify),COD,RTO,First-Time,2499,,Agency 16-inch Carousel,Facebook,9812541406
+BR-7152,2026-10-04,Commuter 28L,Black,Website (Shopify),COD,Retained,First-Time,2499,,Riya UGC Video,Friend or family,9857385032
+BR-7153,2026-10-07,Commuter 28L,Sage Green,Website (Shopify),COD,Retained,First-Time,2499,,,,9870269727
+BR-7154,2026-10-26,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,First-Time,2499,,Google PMax Brand,,9890801579
+BR-7155,2026-10-05,Voyager 40L Duffle,Black,Website (Shopify),Prepaid,Retained,First-Time,3699,ANANYA15,,Influencer,9812548525
+BR-7156,2026-10-01,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,Repeat,2499,,Studio Spec Video,Friend or family,9882456384
+BR-7157,2026-10-04,Voyager 40L Duffle,Olive,Website (Shopify),COD,Retained,First-Time,3699,,,YouTube,9872932206
+BR-7158,2026-10-08,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,Repeat,2499,,,,9816314975
+BR-7159,2026-10-25,Voyager 40L Duffle,Black,Website (Shopify),Prepaid,Returned,First-Time,3699,,,,9882639740
+BR-7160,2026-10-01,Voyager 40L Duffle,Olive,Website (Shopify),Prepaid,Retained,Repeat,3699,,Agency 16-inch Carousel,,9853415195
+BR-7161,2026-10-26,Commuter 28L,Sage Green,Website (Shopify),COD,Retained,First-Time,2499,,,Influencer,9877230146
+BR-7162,2026-10-19,Voyager 40L Duffle,Olive,Website (Shopify),Prepaid,Retained,First-Time,3699,,Studio Spec Video,YouTube,9898970682
+BR-7163,2026-10-27,Commuter 28L,Black,Website (Shopify),COD,Retained,Repeat,2499,,,Facebook,9891151331
+BR-7164,2026-11-27,Commuter 28L,Black,Corporate & Pop-ups,Prepaid,Retained,Repeat,24990,,,,9829216582
+BR-7165,2026-11-06,Commuter 28L,Black,Corporate & Pop-ups,Prepaid,Retained,Repeat,24990,,,,9853147161
+BR-7166,2026-11-25,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9849128719
+BR-7167,2026-11-16,Junior School Pack 18L,Teal,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9858025154
+BR-7168,2026-11-28,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9836371707
+BR-7169,2026-11-07,Junior School Pack 18L,Teal,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9865342859
+BR-7170,2026-11-20,Junior School Pack 18L,Teal,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9823872987
+BR-7171,2026-11-19,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9877751209
+BR-7172,2026-11-27,Junior School Pack 18L,Teal,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9841343194
+BR-7173,2026-11-22,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9837721156
+BR-7174,2026-11-20,Junior School Pack 18L,Teal,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9845483321
+BR-7175,2026-11-25,Junior School Pack 18L,Teal,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9883044084
+BR-7176,2026-11-04,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9813676124
+BR-7177,2026-11-24,Junior School Pack 18L,Teal,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9847085720
+BR-7178,2026-11-06,Junior School Pack 18L,Navy,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9865802526
+BR-7179,2026-11-20,Junior School Pack 18L,Teal,WhatsApp Broadcast,Prepaid,Retained,Repeat,1499,,,,9867165038
+BR-7180,2026-11-22,Junior School Pack 18L,Navy,Website (Shopify),Prepaid,Retained,First-Time,1499,,Studio Spec Video,,9874183027
+BR-7181,2026-11-06,Commuter 28L,Dusty Rose,Website (Shopify),COD,RTO,First-Time,2499,,,,9871627286
+BR-7182,2026-11-05,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,Repeat,2499,,,Google,9826290613
+BR-7183,2026-11-11,Commuter 28L,Sage Green,Website (Shopify),COD,RTO,First-Time,2499,,,,9898475693
+BR-7184,2026-11-28,Voyager 40L Duffle,Black,Website (Shopify),Prepaid,Returned,First-Time,3699,RIYA15,Riya UGC Video,,9880305701
+BR-7185,2026-11-23,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,,,Influencer,9826150891
+BR-7186,2026-11-02,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,Repeat,2499,ANANYA15,Ananya Sunset Reel,,9826184308
+BR-7187,2026-11-04,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,First-Time,2499,,,Influencer,9811612611
+BR-7188,2026-11-11,Voyager 40L Duffle,Black,Website (Shopify),COD,Retained,First-Time,3699,RIYA15,Riya UGC Video,,9852059057
+BR-7189,2026-11-14,Commuter 28L,Dusty Rose,Website (Shopify),COD,RTO,First-Time,2499,,,YouTube,9897094005
+BR-7190,2026-11-18,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,Repeat,2499,RIYA15,Riya UGC Video,YouTube,9881238069
+BR-7191,2026-11-19,Commuter 28L,Black,Website (Shopify),COD,RTO,First-Time,2499,,Agency 16-inch Carousel,,9872385137
+BR-7192,2026-11-12,Commuter 28L,Black,Website (Shopify),Prepaid,Returned,First-Time,2499,,Agency 16-inch Carousel,Influencer,9866090858
+BR-7193,2026-11-01,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,First-Time,2499,,Studio Spec Video,Instagram,9874728407
+BR-7194,2026-11-03,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Returned,First-Time,2499,,,,9882634043
+BR-7195,2026-11-09,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,First-Time,2499,,,Facebook,9879043708
+BR-7196,2026-11-24,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,Repeat,2499,,Agency 16-inch Carousel,,9875083521
+BR-7197,2026-11-08,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,Repeat,2499,,,,9838179264
+BR-7198,2026-11-01,Voyager 40L Duffle,Olive,Website (Shopify),COD,Returned,First-Time,3699,ANANYA15,Ananya Sunset Reel,,9835800274
+BR-7199,2026-11-20,Voyager 40L Duffle,Black,Website (Shopify),Prepaid,Returned,First-Time,3699,,Google PMax Brand,,9868792239
+BR-7200,2026-11-14,Commuter 28L,Dusty Rose,Website (Shopify),COD,Returned,First-Time,2499,RIYA15,Riya UGC Video,,9879759396
+BR-7201,2026-11-27,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,,Google PMax Brand,,9883984055
+BR-7202,2026-11-02,Voyager 40L Duffle,Olive,Website (Shopify),Prepaid,Retained,Repeat,3699,ANANYA15,,YouTube,9875535281
+BR-7203,2026-11-22,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,,Google PMax Brand,Friend or family,9848938600
+BR-7204,2026-11-06,Commuter 28L,Dusty Rose,Website (Shopify),COD,Retained,First-Time,2499,,,Friend or family,9866648982
+BR-7205,2026-11-28,Commuter 28L,Sage Green,Website (Shopify),COD,Retained,First-Time,2499,,,YouTube,9873738799
+BR-7206,2026-11-03,Commuter 28L,Black,Website (Shopify),COD,Returned,First-Time,2499,RIYA15,Riya UGC Video,Google,9847360513
+BR-7207,2026-11-21,Commuter 28L,Sage Green,Website (Shopify),COD,Retained,First-Time,2499,,,,9893658074
+BR-7208,2026-11-11,Voyager 40L Duffle,Black,Website (Shopify),COD,Returned,First-Time,3699,,,YouTube,9835034097
+BR-7209,2026-11-21,Junior School Pack 18L,Navy,Website (Shopify),Prepaid,Retained,Repeat,1499,,,Influencer,9812928938
+BR-7210,2026-11-27,Commuter 28L,Black,Website (Shopify),Prepaid,Returned,First-Time,2499,RIYA15,,YouTube,9894467373
+BR-7211,2026-11-09,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,First-Time,2499,,,,9883812094
+BR-7212,2026-11-01,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,,,,9812131520
+BR-7213,2026-11-16,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,Repeat,2499,ANANYA15,Ananya Sunset Reel,Google,9866627091
+BR-7214,2026-11-19,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,RIYA15,Riya UGC Video,Google,9846259087
+BR-7215,2026-11-17,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,Repeat,2499,,,,9849750258
+BR-7216,2026-11-07,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,,Studio Spec Video,,9845638234
+BR-7217,2026-11-07,Voyager 40L Duffle,Black,Website (Shopify),Prepaid,Returned,First-Time,3699,RIYA15,Riya UGC Video,,9871961221
+BR-7218,2026-11-28,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,ANANYA15,,Friend or family,9855405416
+BR-7219,2026-11-17,Junior School Pack 18L,Navy,Website (Shopify),Prepaid,Retained,Repeat,1499,,,,9899756430
+BR-7220,2026-11-24,Voyager 40L Duffle,Black,Website (Shopify),COD,Returned,First-Time,3699,,,Instagram,9814223493
+BR-7221,2026-11-25,Commuter 28L,Black,Website (Shopify),COD,RTO,Repeat,2499,,Google PMax Brand,Friend or family,9821440620
+BR-7222,2026-11-09,Commuter 28L,Black,Website (Shopify),Prepaid,Returned,First-Time,2499,,,,9859456847
+BR-7223,2026-11-09,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,First-Time,2499,,,,9859456847
+BR-7224,2026-11-21,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,Repeat,2499,,Agency 16-inch Carousel,Facebook,9827439813
+BR-7225,2026-11-08,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,,,Friend or family,9858456516
+BR-7226,2026-11-14,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,,,,9839939853
+BR-7227,2026-11-15,Commuter 28L,Black,Website (Shopify),COD,Returned,First-Time,2499,,,Friend or family,9866553842
+BR-7228,2026-11-21,Voyager 40L Duffle,Black,Website (Shopify),Prepaid,Returned,First-Time,3699,,,Friend or family,9833608195
+BR-7229,2026-11-14,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,,,Friend or family,9881914094
+BR-7230,2026-11-08,Commuter 28L,Black,Website (Shopify),COD,Retained,First-Time,2499,,,YouTube,9865749948
+BR-7231,2026-11-06,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,,,Instagram,9822902721
+BR-7232,2026-11-25,Commuter 28L,Black,Website (Shopify),COD,Retained,First-Time,2499,ANANYA15,,Google,9819973418
+BR-7233,2026-11-17,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,,Google PMax Brand,YouTube,9895353260
+BR-7234,2026-11-06,Voyager 40L Duffle,Olive,Website (Shopify),Prepaid,Retained,First-Time,3699,,Google PMax Brand,,9872539319
+BR-7235,2026-11-10,Voyager 40L Duffle,Black,Website (Shopify),COD,Retained,First-Time,3699,ANANYA15,,Facebook,9837477626
+BR-7236,2026-11-23,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,Repeat,2499,,,Facebook,9883538239
+BR-7237,2026-11-23,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,First-Time,2499,,,YouTube,9833546169
+BR-7238,2026-11-08,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Retained,First-Time,2499,RIYA15,,Facebook,9822956062
+BR-7239,2026-11-28,Voyager 40L Duffle,Black,Website (Shopify),Prepaid,Retained,First-Time,3699,ANANYA15,,Facebook,9855489564
+BR-7240,2026-11-28,Junior School Pack 18L,Navy,Website (Shopify),COD,Retained,First-Time,1499,,Studio Spec Video,Google,9822697282
+BR-7241,2026-11-20,Commuter 28L,Dusty Rose,Website (Shopify),COD,RTO,Repeat,2499,,Studio Spec Video,,9846356617
+BR-7242,2026-11-28,Commuter 28L,Dusty Rose,Website (Shopify),Prepaid,Returned,Repeat,2499,,Agency 16-inch Carousel,,9855068902
+BR-7243,2026-11-19,Commuter 28L,Sage Green,Website (Shopify),Prepaid,Retained,Repeat,2499,RIYA15,,,9841906284
+BR-7244,2026-11-06,Commuter 28L,Black,Website (Shopify),Prepaid,Retained,Repeat,2499,,,Instagram,9870028562
